@@ -13,7 +13,6 @@ It includes:
 
 The project demonstrates how a Playwright agent-based workflow can help:
 
-- plan a test strategy from product requirements
 - generate Playwright test specs from a plan
 - validate the user journeys in a real browser
 - repair failing locators or assertions when UI behavior changes
